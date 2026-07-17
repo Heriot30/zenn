@@ -3,7 +3,7 @@ title: "Ryzen AI 9 HX 370でローカルLLMのメモリを取り戻す ― UMA F
 emoji: "🧠"
 type: "tech"
 topics: ["llm", "linux", "fedora", "amd", "localllm"]
-published: false
+published: true
 ---
 
 ## 背景
