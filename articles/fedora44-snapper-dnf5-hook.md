@@ -3,7 +3,7 @@ title: "Fedora 44でsnapperのdnf連動スナップショットを設定する �
 emoji: "📸"
 type: "tech"
 topics: ["fedora", "btrfs", "snapper", "dnf", "linux"]
-published: false
+published: true
 ---
 
 ## やりたいこと
