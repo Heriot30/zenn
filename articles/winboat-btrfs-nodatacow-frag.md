@@ -1,9 +1,15 @@
 ---
-title: "WinBoatのVMディスクイメージの断片化、198,227エクステント ― Btrfsのnodatacowと--sparse=alwaysの三重罠"
-emoji: "🐧"
-type: "tech"
-topics: ["btrfs", "linux", "fedora", "vm", "podman"]
+title: WinBoatのVMディスクイメージの断片化、198,227エクステント ― Btrfsのnodatacowと--sparse=alwaysの三重罠
+emoji: 🐧
+type: tech
+topics:
+  - btrfs
+  - linux
+  - fedora
+  - vm
+  - podman
 published: false
+date: 2026-07-31
 ---
 
 ## はじめに
